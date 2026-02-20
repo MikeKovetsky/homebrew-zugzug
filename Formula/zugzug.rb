@@ -1,8 +1,8 @@
 class Zugzug < Formula
   desc "WC3 metagame for AI coding agents — sounds, achievements, economy, roasts"
   homepage "https://github.com/MikeKovetsky/zugzug.sh"
-  url "https://github.com/MikeKovetsky/zugzug.sh/archive/refs/tags/v3.1.0.tar.gz"
-  sha256 "5f15dd9208c1d818a0dccbd45556456cdc0b1365fc1eb0e5ee1b3ca48e7bb287"
+  url "https://github.com/MikeKovetsky/zugzug.sh/archive/refs/tags/v3.4.1.tar.gz"
+  sha256 "533e52b5ae6539803fb97f91b857f828066c5dfd88eb3f08a6cb95efebaeb408"
   license "MIT"
 
   depends_on "python@3"
